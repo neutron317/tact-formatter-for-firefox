@@ -1,0 +1,19 @@
+g{
+    "manifest_version": 3,
+    "name": "TACT-formatter for firefox",
+    "version": "1.0",
+
+    "description": "TACT-fomatterの機能をfirefoxで動作可能にしたものです",
+
+    "icons": {
+        "48": "icons/border-48.png"
+    },
+
+    "content_scripts": [
+        {
+        "matches": ["*://tact.ac.thers.ac.jp/portal*"],
+        "js": ["script.js"]
+        }
+    ]
+    
+}
