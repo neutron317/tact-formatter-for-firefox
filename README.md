@@ -1,2 +1,2 @@
-# tact-formatter-for-firefix
-tact-formatterのパクリです
+# tact-formatter-for-firefox
+tact-formatterをfirefoxで使えるようにしたい
