@@ -1,2 +1,2 @@
 # tact-formatter-for-firefox
-tact-formatterをfirefoxで使えるようにしたい
+tact-formatterと同じ機能を持ったものをfirefoxで使いたい
